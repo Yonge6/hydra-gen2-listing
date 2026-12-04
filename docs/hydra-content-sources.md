@@ -16,6 +16,8 @@ Shared CSS is retained from that revision; font URLs are made repository-relativ
 
 Confirmed data includes four bed sizes, up to 2,000 mm/s raster engraving, 4G acceleration, up to 2,000 DPI, 0.07 mm focused spot, ≤0.01 mm repeat positioning, 225 mm Z travel, GT5 control, dual air assist and supported source configurations.
 
+Machine & electrical dimensions use the configuration-specific Machine Size row on page 7 of the bundled `public/downloads/onelaser-hydra-gen2-brochure.pdf`. Hydra 9 Pro and Hybrid have different lengths. Hydra 13 and 16 share dimensions between Pro and Hybrid. Hydra 13 is 1,445 mm wide according to the brochure for both configurations; the public Gen2 collection table lists 1,045 mm, which is not used here.
+
 Conflicting fiber wattages are deliberately omitted. Fiber is optional on supported 70W configurations, subject to availability and compatibility confirmation. Standard 38W Hybrid requires a 70W upgrade first. RF is air-cooled; Hybrid glass DC CO₂ is water-cooled. Rotary work requires a compatible optional rotary. Bare metal is not presented as a standard RF CO₂ engraving application.
 
 ## Prices and official purchase paths

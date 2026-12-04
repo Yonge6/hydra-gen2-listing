@@ -821,12 +821,29 @@ const specs = [
     "title": "Machine & electrical",
     "rows": [
       [
+        "Hydra 7 Pro size",
+        "1,300 × 1,045 × 1,035 mm",
+        "Length × width × height"
+      ],
+      [
         "Hydra 9 Pro size",
-        "1,500 × 1,045 × 1,035 mm"
+        "1,500 × 1,045 × 1,035 mm",
+        "Length × width × height"
       ],
       [
         "Hydra 9 Hybrid size",
-        "1,900 × 1,045 × 1,035 mm"
+        "1,900 × 1,045 × 1,035 mm",
+        "Length × width × height"
+      ],
+      [
+        "Hydra 13 Pro / Hybrid size",
+        "1,900 × 1,445 × 1,035 mm",
+        "Length × width × height"
+      ],
+      [
+        "Hydra 16 Pro / Hybrid size",
+        "2,200 × 1,545 × 1,035 mm",
+        "Length × width × height"
       ],
       [
         "Power supply",
